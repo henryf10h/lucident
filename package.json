@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@lucid-agents/core": "latest",
-    "@lucid-agents/hono": "^0.7.20",
+    "@lucid-agents/hono": "0.7.20",
     "@lucid-agents/http": "latest",
     "@lucid-agents/payments": "latest",
     "hono": "^4.0.0",
